@@ -44,7 +44,7 @@ Once you know it's a bug, there's a couple of things that we absolutely must hav
 ## Helpful additions
 Adding this stuff can make my job a lot easier. It's not required, but better bug reports means a faster response from me.
 * Use Github-flavored markdown! If you have short ZenScript code, that you want to write, use this code: 
-  * `recipes.remove(<minecraft:log:1>)`
+  `recipes.remove(<minecraft:log:1>)`
 
 ## Feedback
 Often times, I'll have questions about the problem you report. Keep an eye on your bug report, because if we have a question, and you don't reply for a month, the bug may not get fixed until after you reply.
