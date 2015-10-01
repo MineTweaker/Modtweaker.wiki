@@ -53,6 +53,6 @@ Often times, I'll have questions about the problem you report. Keep an eye on yo
 Questions, comments, confusion, need to check if something is how it's supposed to be? we hang out in the Esper.net #jaredlll08 channel, and you're welcome to drop by and chat.
 
 ## Patience
-We are mod developer in our spare time, and We do my best to respond immediately when bugs get reported. That said, we have a job and a life outside of Minecraft. Any bug that gets reported will get fixed eventually, as long as enough information is included.
+We are mod developers in our spare time, and we do my best to respond immediately when bugs get reported. That said, we have a job and a life outside of Minecraft. Any bug that gets reported will get fixed eventually, as long as enough information is included.
 
 This was shameless copied from [Minechems Guidelines](https://github.com/jakimfett/Minechem/wiki/Bug-Reporting-Guidelines). Thank you @jakimfett
