@@ -18,7 +18,7 @@ The first step in submitting a good bug report is making sure it's actually a bu
 * If the bug has to do with another mod, removing all unnecessary mods ensures that there's no conflict.
 
 ## Are you running the latest version?
-Normally, we don't recommend using dev builds, but when you run into a bug, please check to see if it's still a problem in the latest released dev build. You could also try using the [latest build from Jenkins](http://ci.tterrag.com/job/ModTweaker2/), but those tend to be unstable at times. Making sure that any dependencies are up to date is a good idea too.
+Normally, we don't recommend using dev builds, but when you run into a bug, please check to see if it's still a problem in the latest released dev build. You could also try using the [latest build from Jenkins](http://ci.tterrag.com/job/ModTweaker2/), but those tend to be unstable at times. Making sure that any dependencies are up to date is a good idea too. Please do not use Jenkin builds in a modpack because of obvious reasons. If you find a bug with the Jenkins version please add that to your bug report.
 
 ## Basic requirements
 Once you know it's a bug, there's a couple of things that we absolutely must have. Reports without these will normally not get fixed, because there simply isn't enough information.
