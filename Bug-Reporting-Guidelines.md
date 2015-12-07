@@ -47,10 +47,10 @@ Adding this stuff can make my job a lot easier. It's not required, but better bu
   `recipes.remove(<minecraft:log:1>)`
 
 ## Feedback
-Often times, I'll have questions about the problem you report. Keep an eye on your bug report, because if we have a question, and you don't reply for a month, the bug may not get fixed until after you reply.
+Often times, We'll have questions about the problem you report. Keep an eye on your bug report, because if we have a question, and you don't reply for a month, the bug may not get fixed until after you reply.
 
 ## Contact
-Questions, comments, confusion, need to check if something is how it's supposed to be? we hang out in the Esper.net #jaredlll08 channel, and you're welcome to drop by and chat.
+Questions, comments, confusion, need to check if something is how it's supposed to be? We hang out in the Esper.net #jaredlll08 channel, and you're welcome to drop by and chat.
 
 ## Patience
 We are mod developers in our spare time, and we do my best to respond immediately when bugs get reported. That said, we have a job and a life outside of Minecraft. Any bug that gets reported will get fixed eventually, as long as enough information is included.
