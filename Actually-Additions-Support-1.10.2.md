@@ -6,10 +6,10 @@ The following handlers are supported:
 * Compost
 * Crusher
 * Empowerer
-```
-Each of these handlers can have recipes added or removed:
 
-Parameters marked as red are optional and can be left out
+Each of these handlers can have recipes added or removed:
+```
+Parameters surrounded by {} are optional and can be
 
 //Atomic Reconstructor
 //InputStack, OutputStack, Energy
@@ -30,7 +30,7 @@ mods.actuallyadditions.Compost.addRecipe(<minecraft:sugar>, <minecraft:snow>, <m
 mods.actuallyadditions.Compost.remove(<minecraft:dirt>);
 
 //Crusher
-//InputStack, OutputStack, Output2Stack, Output2Chance
+//InputStack, OutputStack, {Output2Stack}, {Output2Chance}
 mods.actuallyadditions.Crusher.addRecipe(<minecraft:iron_ore>, <minecraft:iron_ingot>, <minecraft:stone>, 50);
 //InputStack
 mods.actuallyadditions.Crusher.remove(<minecraft:gold_ore>);
