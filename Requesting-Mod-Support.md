@@ -4,4 +4,4 @@ Before you make a request that Modtweaker should support a mod, consider followi
 
 Please respect that we prefer Minetweaker Support by the Mods itself, because maintaining all this support in Modtweaker is a major [PITA](http://www.urbandictionary.com/define.php?term=pita).
 
-When there won't be support from the Mod itself and they is OpenSource or has an API, there's a good chance that we support this mod.
+When there won't be support from the Mod itself and they are OpenSource or have an API, there's a better chance that we will support this mod.
